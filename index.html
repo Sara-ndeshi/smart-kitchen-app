@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Kitchen Recipe Finder & Grocery Planner</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Link pointing directly to your sidebar's style.css name -->
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+
+<body>
+
+    <div id="header-include"></div>
+
+    <main class="dashboard-container">
+        <!-- Panel 1: Pantry Input -->
+        <aside class="dashboard-panel" aria-label="Ingredient Input & Filters">
+            <div class="panel-header">
+                <h2>Your Pantry</h2>
+            </div>
+            <form id="ingredient-form" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <input type="text" id="ingredient-input" placeholder="Add ingredient..."
+                        aria-label="Add ingredient">
+                    <button type="submit" id="add-ingredient-btn">+</button>
+                </div>
+            </form>
+            <div id="ingredient-tags" class="tag-container" role="list"></div>
+        </aside>
+
+        <!-- Panel 2: Recipe Feed Grid -->
+        <section class="dashboard-panel" aria-label="Recipe Search Results">
+            <div class="panel-header">
+                <h2>Matching Recipes</h2>
+            </div>
+            <div id="recipe-results-grid" class="results-grid"></div>
+        </section>
+
+        <!-- Panel 3: Active Recipe Display -->
+        <aside class="dashboard-panel" aria-label="Recipe Details">
+            <div class="panel-header">
+                <h2>Recipe View</h2>
+            </div>
+            <div id="active-recipe-content"></div>
+        </aside>
+    </main>
+
+    <div id="footer-include"></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>
